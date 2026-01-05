@@ -2,6 +2,7 @@
 This project focuses on analyzing movie sales and performance data to uncover insights related to revenue, ratings, genres, runtime, and audience engagement. Using Microsoft Power BI, raw movie data was transformed into interactive dashboards that help stakeholders understand trends and make data-driven decisions.
 # Insights
 The movie industry shows a steady increase in both movie releases and total revenue over time, indicating continuous growth and strong market demand.
+
 Revenue growth is driven more by volume and top-performing movies rather than consistently high audience ratings, as average ratings show slight fluctuations and a mild decline in later years.
 Genre plays a critical role in performance: drama and action-oriented genres dominate in movie count, ratings, and revenue, while some genres are oversaturated without proportional returns.
 A small set of top movies and directors contributes a large share of total revenue, highlighting a strong dependency on high-performing titles and creators.
